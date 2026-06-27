@@ -37,6 +37,7 @@ Business Analytics
 📂 Data Model
 
 The solution follows a Star Schema architecture.
+
 <img width="1177" height="780" alt="image" src="https://github.com/user-attachments/assets/6499adf1-28f8-4bfe-98d9-833c03707273" />
 
 
@@ -75,9 +76,8 @@ Office Supplies generated the highest revenue.
 West region contributed the largest share of sales.
 Profit margin reached 13.03%.
 
-Screenshot
+<img width="1183" height="667" alt="image" src="https://github.com/user-attachments/assets/dc062a3e-f883-4227-a359-6615ec671d7c" />
 
-(Insert your Executive Dashboard screenshot here.)
 
 🌍 2. Geographic Sales Analysis
 
@@ -99,9 +99,8 @@ California generated the highest sales.
 West region led both Sales and Profit.
 Geographic performance updates dynamically with slicers.
 
-Screenshot
+<img width="1185" height="664" alt="image" src="https://github.com/user-attachments/assets/a8fd0dcf-63f8-478a-8610-555574c2a750" />
 
-(Insert your Geographic Dashboard screenshot here.)
 
 🎯 3. Sales Performance KPI
 
@@ -124,9 +123,8 @@ Sales, Profit and Volume exceeded their respective targets.
 Office Supplies remained the strongest performing category.
 Top products significantly contribute to total revenue.
 
-Screenshot
+<img width="1183" height="665" alt="image" src="https://github.com/user-attachments/assets/6174ff95-13e6-45cf-84cd-286c5c416a07" />
 
-(Insert your KPI Dashboard screenshot here.)
 
 📦 4. Product Performance Analysis
 
@@ -148,9 +146,8 @@ Canon imageCLASS 2200 Advanced Copier is the best-performing product.
 A small number of products generate the majority of total sales.
 Profitability varies significantly across product categories.
 
-Screenshot
+<img width="1186" height="660" alt="image" src="https://github.com/user-attachments/assets/d5de2899-06a5-48ff-90c1-6cd769013099" />
 
-(Insert your Product Dashboard screenshot here.)
 
 📊 Key Features
 
