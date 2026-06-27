@@ -152,23 +152,14 @@ Profitability varies significantly across product categories.
 📊 Key Features
 
 ✔ Executive Dashboard
-
 ✔ Interactive Slicers
-
 ✔ Dynamic KPIs
-
 ✔ DAX Measures
-
 ✔ Conditional Formatting
-
 ✔ Pareto Analysis (80/20)
-
 ✔ Bubble Chart Analysis
-
 ✔ Geographic Mapping
-
 ✔ Dynamic Business Insights
-
 ✔ Star Schema Data Model
 
 📌 DAX Highlights
