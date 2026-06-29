@@ -76,7 +76,8 @@ Office Supplies generated the highest revenue.
 West region contributed the largest share of sales.
 Profit margin reached 13.03%.
 
-<img width="1183" height="667" alt="image" src="https://github.com/user-attachments/assets/dc062a3e-f883-4227-a359-6615ec671d7c" />
+<img width="1483" height="839" alt="image" src="https://github.com/user-attachments/assets/38303b72-5474-4176-bba1-8b7c5e3a39de" />
+
 
 
 🌍 2. Geographic Sales Analysis
