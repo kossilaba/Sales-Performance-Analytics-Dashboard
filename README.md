@@ -149,7 +149,8 @@ Canon imageCLASS 2200 Advanced Copier is the best-performing product.
 A small number of products generate the majority of total sales.
 Profitability varies significantly across product categories.
 
-<img width="1186" height="660" alt="image" src="https://github.com/user-attachments/assets/d5de2899-06a5-48ff-90c1-6cd769013099" />
+<img width="1480" height="828" alt="image" src="https://github.com/user-attachments/assets/b1c29edf-f698-495c-8263-aeb0dd88a7ea" />
+
 
 
 📊 Key Features
@@ -179,6 +180,9 @@ Most Profitable Product
 Pareto Analysis
 Cumulative Sales
 Dynamic Insights
+
+<img width="251" height="750" alt="image" src="https://github.com/user-attachments/assets/78b06b2f-1c77-4cb6-bc77-14ed50100d4d" />
+
 
 📈 Business Value
 
