@@ -14,8 +14,7 @@ Product Performance Analysis
 
 The project demonstrates data modeling, DAX calculations, KPI development, interactive visualizations, and business storytelling.
 
-
-
+https://github.com/kossilaba/Sales-Performance-Analytics-Dashboard/blob/main/Demo.mp4
 
 
 🎯Business Objectives
