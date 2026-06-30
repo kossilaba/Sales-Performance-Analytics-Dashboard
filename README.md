@@ -124,7 +124,9 @@ Sales, Profit and Volume exceeded their respective targets.
 Office Supplies remained the strongest performing category.
 Top products significantly contribute to total revenue.
 
-<img width="1183" height="665" alt="image" src="https://github.com/user-attachments/assets/6174ff95-13e6-45cf-84cd-286c5c416a07" />
+<img width="1279" height="718" alt="image" src="https://github.com/user-attachments/assets/7f2b45ff-0d5d-44fc-aecd-df51cd80a93c" />
+
+
 
 
 📦 4. Product Performance Analysis
