@@ -14,6 +14,10 @@ Product Performance Analysis
 
 The project demonstrates data modeling, DAX calculations, KPI development, interactive visualizations, and business storytelling.
 
+
+
+
+
 🎯Business Objectives
 
 The dashboard was designed to answer key business questions such as:
